@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Developer avatar illustration</title>
+  <desc id="avatarDesc">Friendly circular vector portrait inside a blue frame</desc>
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="100" cy="100" r="88" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <circle cx="100" cy="100" r="94" fill="#DDF4FF" stroke="#0969DA" stroke-width="4" />
+
+  <g clip-path="url(#circleClip)">
+    <!-- Background -->
+    <circle cx="100" cy="100" r="88" fill="#EBF6FF" />
+
+    <!-- Shoulders / shirt -->
+    <path d="M34 196 C38 148 64 134 100 134 C136 134 162 148 166 196 Z" fill="#0969DA" />
+    <path d="M84 136 L100 156 L116 136" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Neck -->
+    <rect x="88" y="114" width="24" height="24" rx="10" fill="#F4C7A1" />
+
+    <!-- Head -->
+    <circle cx="100" cy="88" r="34" fill="#FAD4B4" />
+
+    <!-- Hair -->
+    <path d="M65 86 C64 56 84 44 102 44 C124 44 137 58 135 84 C128 69 116 64 100 64 C84 64 73 70 65 86 Z" fill="#1F2937" />
+
+    <!-- Eyes -->
+    <circle cx="88" cy="89" r="3.6" fill="#1F2937" />
+    <circle cx="112" cy="89" r="3.6" fill="#1F2937" />
+
+    <!-- Smile -->
+    <path d="M89 102 Q100 111 111 102" fill="none" stroke="#1F2937" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

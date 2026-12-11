@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website — GitHub Pages Demo</title>
+  <!-- Relative path so CSS loads locally and on GitHub Pages -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Load JavaScript after HTML parsing completes -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">MyWebsite</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#features">Files</a>
+        <a href="#demo">Demo</a>
+        <a href="#checklist">Checklist</a>
+      </nav>
+      <button id="theme-toggle" class="btn btn-secondary btn-sm" type="button" aria-label="Toggle color theme">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub Pages Starter Project</p>
+          <h1>Welcome to My First Website</h1>
+          <p class="lead">
+            This clean, beginner-friendly static website is built with plain HTML, CSS, and JavaScript.
+            Upload the contents of this folder to a public GitHub repository to publish it online for free.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demo">Try Interactive Demo</a>
+            <a class="btn btn-secondary" href="#checklist">Launch Checklist</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="images/hero-banner.svg"
+            alt="Illustration of a published static website in a web browser"
+            width="600"
+            height="380"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-avatar">
+            <img
+              src="images/avatar.svg"
+              alt="Developer avatar illustration"
+              width="140"
+              height="140"
+            >
+          </div>
+          <div class="about-body">
+            <h2>About This Starter Site</h2>
+            <p>
+              Every static website hosted on GitHub Pages starts with a main <code>index.html</code> file at the
+              repository root, paired with stylesheets, scripts, and local assets using relative paths.
+            </p>
+            <div class="file-tree" aria-label="Project folder structure">
+              <code>MyWebsite/</code> &rarr;
+              <code>index.html</code> (Required),
+              <code>style.css</code>,
+              <code>script.js</code>,
+              <code>images/</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's Inside Section -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">What's Inside This Project</h2>
+        <p class="section-subtitle">
+          Three core web files and an <code>images/</code> folder—no build tools or backend servers required.
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <span class="badge">index.html</span>
+            <h3>HTML5 Structure</h3>
+            <p>
+              Semantic landmarks (<code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>,
+              <code>&lt;footer&gt;</code>) give your page clear meaning and accessibility.
+            </p>
+          </article>
+          <article class="card">
+            <span class="badge">style.css</span>
+            <h3>Responsive CSS Styling</h3>
+            <p>
+              CSS custom properties power light and dark themes, while Grid and Flexbox adapt smoothly to
+              desktop and mobile screens.
+            </p>
+          </article>
+          <article class="card">
+            <span class="badge">script.js</span>
+            <h3>JavaScript Interactivity</h3>
+            <p>
+              Vanilla DOM scripts handle the theme toggle, greeting form, click counter, and persistent
+              launch checklist without external libraries.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="section">
+      <div class="container">
+        <h2 class="section-title">Interactive JavaScript Demo</h2>
+        <p class="section-subtitle">
+          Test that <code>script.js</code> is connected and running in your browser.
+        </p>
+        <div class="demo-grid">
+          <div class="card demo-card">
+            <h3>Live Greeting Box</h3>
+            <p>Type your name below and click <strong>Say Hello</strong> (or press Enter).</p>
+            <form class="greeting-form" onsubmit="return false;">
+              <label class="sr-only" for="name-input">Your name</label>
+              <input
+                id="name-input"
+                type="text"
+                placeholder="Enter your name..."
+                autocomplete="name"
+              >
+              <button id="greet-btn" class="btn btn-primary" type="button">Say Hello</button>
+            </form>
+            <p id="greeting-output" class="demo-output" aria-live="polite">
+              Waiting for your name...
+            </p>
+          </div>
+
+          <div class="card demo-card">
+            <h3>Click Counter</h3>
+            <p>Click the button to verify live state updates in the browser.</p>
+            <div class="counter-display">
+              Clicks: <strong id="click-count">0</strong>
+            </div>
+            <div class="counter-actions">
+              <button id="counter-btn" class="btn btn-primary" type="button">Click Me (+1)</button>
+              <button id="reset-btn" class="btn btn-secondary" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Pages Launch Checklist -->
+    <section id="checklist" class="section section-alt">
+      <div class="container">
+        <div class="checklist-header">
+          <div>
+            <h2 class="section-title">GitHub Pages Launch Checklist</h2>
+            <p class="section-subtitle">
+              Track your progress as you follow the upload and hosting procedure.
+            </p>
+          </div>
+          <span id="checklist-progress" class="progress-pill">0 / 5 completed</span>
+        </div>
+
+        <ul class="checklist-list">
+          <li class="checklist-item">
+            <label>
+              <input type="checkbox" class="step-checkbox" data-step="step-1">
+              <span><strong>Create a Public GitHub repository</strong> (for example, <code>my-first-website</code>).</span>
+            </label>
+          </li>
+          <li class="checklist-item">
+            <label>
+              <input type="checkbox" class="step-checkbox" data-step="step-2">
+              <span><strong>Upload the files inside <code>MyWebsite/</code></strong> so <code>index.html</code> sits in the repository root.</span>
+            </label>
+          </li>
+          <li class="checklist-item">
+            <label>
+              <input type="checkbox" class="step-checkbox" data-step="step-3">
+              <span><strong>Enable GitHub Pages</strong> under <em>Settings &rarr; Pages</em> (Source: <code>main</code> branch, <code>/ (root)</code>).</span>
+            </label>
+          </li>
+          <li class="checklist-item">
+            <label>
+              <input type="checkbox" class="step-checkbox" data-step="step-4">
+              <span><strong>Wait a few minutes</strong> and click <em>Visit site</em> to open your live public URL.</span>
+            </label>
+          </li>
+          <li class="checklist-item">
+            <label>
+              <input type="checkbox" class="step-checkbox" data-step="step-5">
+              <span><strong>Make a small edit</strong> to <code>index.html</code> or <code>style.css</code> and upload/push it to test automatic updates.</span>
+            </label>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> MyWebsite &mdash; Built for GitHub Pages Demo</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
